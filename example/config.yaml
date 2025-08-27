@@ -1,0 +1,22 @@
+# Sync direction: "one-way" or "both"
+sync_direction: one-way
+log_config: true
+
+# Reverse sources and destinations before syncing
+#reverse: true
+
+# Parallel transfers
+parallel: 4
+
+# Optional SSH key (leave null to use password prompt)
+ssh_key: null
+
+sources:
+  - path: "/home/aitr/copyacross/filetocopy/"
+    type: folder
+    host: null
+
+destinations:
+  - path: "/Users/compile_sanatan/FixIt/filetocopy"
+    type: folder
+    host:  compile_sanatan@192.168.0.110  # local machine
